@@ -29,13 +29,13 @@ Identify a growth opportunity for an online programming school by connecting CRM
 
 ## Project presentation / Презентация проекта
 
-[View the full presentation (PDF) / Открыть презентацию (PDF)](CRM_product_analytics_updated.pdf)
+**[Open the full project presentation (PDF) / Открыть полную презентацию проекта (PDF)](CRM_product_analytics_updated.pdf)**
 
-## Visual results / Визуализация
+16 slides covering CRM analysis, marketing and sales performance, product unit economics, growth opportunities and A/B test planning.
 
-![CRM visual overview](figures/overview.png)
+16 слайдов: CRM-анализ, эффективность маркетинга и продаж, юнит-экономика, точки роста и планирование A/B-тестирования.
 
-[Individual charts / Отдельные графики](figures/)
+[Individual charts / Отдельные графики в полном размере](figures/)
 
 ## Repository and execution
 Four preparation notebooks clean Deals, Calls, Contacts and Spend. Two analysis notebooks implement CRM and product models separately. `src/` contains reusable loading, preparation and visualization helpers; `tests/` contains dataset-specific checks.
