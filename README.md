@@ -27,6 +27,10 @@ Identify a growth opportunity for an online programming school by connecting CRM
 - A relative 1% improvement in customer conversion yields approximately €33,497 additional CM in the model, holding other drivers constant. AOV and APC have the same modeled effect; conversion is selected to work with existing contacts.
 - A 14-day experiment with 359 contacts per arm detects only very large conversion changes under the approximate MDE calculation. Extend recruitment or duration before testing moderate effects.
 
+## Project presentation / Презентация проекта
+
+[View the full presentation (PDF) / Открыть презентацию (PDF)](CRM_product_analytics_updated.pdf)
+
 ## Visual results / Визуализация
 
 ![CRM visual overview](figures/overview.png)
